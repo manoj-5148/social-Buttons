@@ -1,0 +1,79 @@
+/* Write your code here. */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+
+.bg {
+  display: flex;
+  justify-content: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/social-buttons-bg.png');
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  max-width: 700px;
+}
+
+.heading {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+}
+
+.btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.button {
+  font-family: 'roboto';
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 12px;
+  height: 40px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  padding: 8px 24px 8px 24px;
+}
+@media screen and (min-width: 768px) {
+  .content {
+    width: 60%;
+  }
+  .heading {
+    font-size: 64px;
+  }
+  .btn {
+    flex-direction: row;
+  }
+  .button {
+    margin: 0px 16px 0px 16px;
+  }
+  .like-button {
+    color: #ffffff;
+    background-color: #eab308;
+  }
+  .comment-button {
+    color: #323f4b;
+    background-color: #ffffff;
+  }
+  .share-button {
+    color: #ffffff;
+    background-color: #1d4ed8;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .content {
+    width: 50%;
+  }
+}
